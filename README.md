@@ -8,7 +8,7 @@ A simple Python utility that greets users by name.
 python greet.py Alice
 ```
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.
 
